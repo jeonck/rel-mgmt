@@ -1,6 +1,596 @@
 {
-  "updatedAt": "2026-11-22T16:05:03.474Z",
+  "updatedAt": "2026-11-29T16:06:18.326Z",
   "events": [
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "rocky-linux",
+      "productName": "Rocky Linux",
+      "category": "platform",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "debian",
+      "productName": "Debian",
+      "category": "platform",
+      "kind": "new-version",
+      "message": "Latest 13.7 → 13.8",
+      "from": "13.7",
+      "to": "13.8"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "esxi",
+      "productName": "VMware ESXi",
+      "category": "platform",
+      "kind": "new-version",
+      "message": "Latest 9.1.1.0100 → 9.1.2.0",
+      "from": "9.1.1.0100",
+      "to": "9.1.2.0"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "vmware-cloud-foundation",
+      "productName": "VMware Cloud Foundation",
+      "category": "platform",
+      "kind": "new-version",
+      "message": "Latest 9.1.1.0 → 9.1.2.0",
+      "from": "9.1.1.0",
+      "to": "9.1.2.0"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "vmware-cloud-foundation",
+      "productName": "VMware Cloud Foundation",
+      "category": "platform",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "proxmox-ve",
+      "productName": "Proxmox VE",
+      "category": "platform",
+      "kind": "new-version",
+      "message": "Latest 9.2 → 9.3",
+      "from": "9.2",
+      "to": "9.3"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "proxmox-ve",
+      "productName": "Proxmox VE",
+      "category": "platform",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "cisco-ios-xe",
+      "productName": "Cisco IOS XE",
+      "category": "platform",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "kubernetes",
+      "productName": "Kubernetes",
+      "category": "container",
+      "kind": "new-version",
+      "message": "Latest 1.37.2 → 1.37.3",
+      "from": "1.37.2",
+      "to": "1.37.3"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "docker-engine",
+      "productName": "Docker Engine",
+      "category": "container",
+      "kind": "new-version",
+      "message": "Latest 29.10.0 → 29.10.1",
+      "from": "29.10.0",
+      "to": "29.10.1"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "docker-engine",
+      "productName": "Docker Engine",
+      "category": "container",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "argo-cd",
+      "productName": "Argo CD",
+      "category": "container",
+      "kind": "new-version",
+      "message": "Latest 3.6.2 → 3.6.3",
+      "from": "3.6.2",
+      "to": "3.6.3"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "argo-workflows",
+      "productName": "Argo Workflows",
+      "category": "container",
+      "kind": "new-version",
+      "message": "Latest 4.1.6 → 4.1.7",
+      "from": "4.1.6",
+      "to": "4.1.7"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "traefik",
+      "productName": "Traefik",
+      "category": "container",
+      "kind": "new-version",
+      "message": "Latest 3.7.19 → 3.8.0",
+      "from": "3.7.19",
+      "to": "3.8.0"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "traefik",
+      "productName": "Traefik",
+      "category": "container",
+      "kind": "verdict-down",
+      "message": "Verdict GO → NO-GO",
+      "from": "GO",
+      "to": "NO-GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "podman",
+      "productName": "Podman",
+      "category": "container",
+      "kind": "new-version",
+      "message": "Latest 6.2.0 → 6.2.1",
+      "from": "6.2.0",
+      "to": "6.2.1"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "podman",
+      "productName": "Podman",
+      "category": "container",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "flux",
+      "productName": "Flux CD",
+      "category": "container",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "ceph",
+      "productName": "Ceph",
+      "category": "storage",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "rook",
+      "productName": "Rook",
+      "category": "storage",
+      "kind": "new-version",
+      "message": "Latest 1.21.2 → 1.21.3",
+      "from": "1.21.2",
+      "to": "1.21.3"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "opentofu",
+      "productName": "OpenTofu",
+      "category": "iac-cicd",
+      "kind": "new-version",
+      "message": "Latest 1.13.9 → 1.13.10",
+      "from": "1.13.9",
+      "to": "1.13.10"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "jenkins",
+      "productName": "Jenkins",
+      "category": "iac-cicd",
+      "kind": "new-version",
+      "message": "Latest 2.591 → 2.592",
+      "from": "2.591",
+      "to": "2.592"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "gitlab",
+      "productName": "GitLab",
+      "category": "iac-cicd",
+      "kind": "new-version",
+      "message": "Latest 19.6.1 → 19.6.2",
+      "from": "19.6.1",
+      "to": "19.6.2"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "gitlab-runner",
+      "productName": "GitLab Runner",
+      "category": "iac-cicd",
+      "kind": "new-version",
+      "message": "Latest 19.6.0 → 19.6.1",
+      "from": "19.6.0",
+      "to": "19.6.1"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "gitlab-runner",
+      "productName": "GitLab Runner",
+      "category": "iac-cicd",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "packer",
+      "productName": "Packer",
+      "category": "iac-cicd",
+      "kind": "new-version",
+      "message": "Latest 1.16.2 → 1.16.3",
+      "from": "1.16.2",
+      "to": "1.16.3"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "gitea",
+      "productName": "Gitea",
+      "category": "iac-cicd",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "grafana",
+      "productName": "Grafana",
+      "category": "observability",
+      "kind": "new-version",
+      "message": "Latest 13.3.1 → 13.3.2",
+      "from": "13.3.1",
+      "to": "13.3.2"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "loki",
+      "productName": "Grafana Loki",
+      "category": "observability",
+      "kind": "new-version",
+      "message": "Latest 3.7.10 → 3.7.11",
+      "from": "3.7.10",
+      "to": "3.7.11"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "loki",
+      "productName": "Grafana Loki",
+      "category": "observability",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "otel-collector",
+      "productName": "OpenTelemetry Collector",
+      "category": "observability",
+      "kind": "new-version",
+      "message": "Latest 0.165.0 → 0.166.0",
+      "from": "0.165.0",
+      "to": "0.166.0"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "otel-collector",
+      "productName": "OpenTelemetry Collector",
+      "category": "observability",
+      "kind": "verdict-down",
+      "message": "Verdict HOLD → NO-GO",
+      "from": "HOLD",
+      "to": "NO-GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "elasticsearch",
+      "productName": "Elasticsearch",
+      "category": "observability",
+      "kind": "new-version",
+      "message": "Latest 9.5.6 → 9.5.7",
+      "from": "9.5.6",
+      "to": "9.5.7"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "opensearch",
+      "productName": "OpenSearch",
+      "category": "observability",
+      "kind": "new-version",
+      "message": "Latest 3.10.0 → 3.10.1",
+      "from": "3.10.0",
+      "to": "3.10.1"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "opensearch",
+      "productName": "OpenSearch",
+      "category": "observability",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → GO",
+      "from": "NO-GO",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "fluent-bit",
+      "productName": "Fluent Bit",
+      "category": "observability",
+      "kind": "new-version",
+      "message": "Latest 5.2.0 → 5.2.1",
+      "from": "5.2.0",
+      "to": "5.2.1"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "fluent-bit",
+      "productName": "Fluent Bit",
+      "category": "observability",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "vector",
+      "productName": "Vector",
+      "category": "observability",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "temurin",
+      "productName": "Eclipse Temurin (JDK)",
+      "category": "runtime",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "spring-boot",
+      "productName": "Spring Boot",
+      "category": "runtime",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "postgresql",
+      "productName": "PostgreSQL",
+      "category": "runtime",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "mariadb",
+      "productName": "MariaDB",
+      "category": "runtime",
+      "kind": "new-version",
+      "message": "Latest 13.0.2 → 13.1.2",
+      "from": "13.0.2",
+      "to": "13.1.2"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "redis",
+      "productName": "Redis",
+      "category": "runtime",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "valkey",
+      "productName": "Valkey",
+      "category": "runtime",
+      "kind": "new-version",
+      "message": "Latest 9.2.0 → 9.2.1",
+      "from": "9.2.0",
+      "to": "9.2.1"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "valkey",
+      "productName": "Valkey",
+      "category": "runtime",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → GO",
+      "from": "NO-GO",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "nginx",
+      "productName": "nginx",
+      "category": "runtime",
+      "kind": "new-version",
+      "message": "Latest 1.31.9 → 1.31.10",
+      "from": "1.31.9",
+      "to": "1.31.10"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "haproxy",
+      "productName": "HAProxy",
+      "category": "runtime",
+      "kind": "new-version",
+      "message": "Latest 3.5-dev13 → 3.5-dev14",
+      "from": "3.5-dev13",
+      "to": "3.5-dev14"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "electron",
+      "productName": "Electron",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 45.4.1 → 45.5.0",
+      "from": "45.4.1",
+      "to": "45.5.0"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "electron",
+      "productName": "Electron",
+      "category": "framework",
+      "kind": "verdict-down",
+      "message": "Verdict HOLD → NO-GO",
+      "from": "HOLD",
+      "to": "NO-GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "flutter",
+      "productName": "Flutter",
+      "category": "framework",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "ionic",
+      "productName": "Ionic Framework",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 9.0.13 → 9.0.14",
+      "from": "9.0.13",
+      "to": "9.0.14"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "ionic",
+      "productName": "Ionic Framework",
+      "category": "framework",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "capacitor",
+      "productName": "Capacitor",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 8.6.2 → 8.6.3",
+      "from": "8.6.2",
+      "to": "8.6.3"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "tauri",
+      "productName": "Tauri",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 2.12.7 → 2.13.0",
+      "from": "2.12.7",
+      "to": "2.13.0"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "tauri",
+      "productName": "Tauri",
+      "category": "framework",
+      "kind": "verdict-down",
+      "message": "Verdict GO → NO-GO",
+      "from": "GO",
+      "to": "NO-GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "qt",
+      "productName": "Qt",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 6.12.0 → 6.12.1",
+      "from": "6.12.0",
+      "to": "6.12.1"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "qt",
+      "productName": "Qt",
+      "category": "framework",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "fastapi",
+      "productName": "FastAPI",
+      "category": "framework",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-11-29T16:06:18.326Z",
+      "productId": "jira-software",
+      "productName": "Jira Software (Data Center)",
+      "category": "enterprise",
+      "kind": "new-version",
+      "message": "Latest 11.3.13 → 11.3.14",
+      "from": "11.3.13",
+      "to": "11.3.14"
+    },
     {
       "at": "2026-11-22T16:05:03.474Z",
       "productId": "esxi",
@@ -3400,592 +3990,6 @@
       "message": "Verdict HOLD → GO",
       "from": "HOLD",
       "to": "GO"
-    },
-    {
-      "at": "2026-10-24T11:43:23.937Z",
-      "productId": "cert-manager",
-      "productName": "cert-manager",
-      "category": "container",
-      "kind": "new-version",
-      "message": "Latest 1.21.2 → 1.21.3",
-      "from": "1.21.2",
-      "to": "1.21.3"
-    },
-    {
-      "at": "2026-10-24T11:43:23.937Z",
-      "productId": "cert-manager",
-      "productName": "cert-manager",
-      "category": "container",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-24T11:43:23.937Z",
-      "productId": "cilium",
-      "productName": "Cilium",
-      "category": "container",
-      "kind": "new-version",
-      "message": "Latest 1.20.3 → 1.20.4",
-      "from": "1.20.3",
-      "to": "1.20.4"
-    },
-    {
-      "at": "2026-10-24T11:43:23.937Z",
-      "productId": "cilium",
-      "productName": "Cilium",
-      "category": "container",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-24T11:43:23.937Z",
-      "productId": "opentofu",
-      "productName": "OpenTofu",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-24T11:43:23.937Z",
-      "productId": "gitlab-runner",
-      "productName": "GitLab Runner",
-      "category": "iac-cicd",
-      "kind": "verdict-down",
-      "message": "Verdict HOLD → NO-GO",
-      "from": "HOLD",
-      "to": "NO-GO"
-    },
-    {
-      "at": "2026-10-24T11:43:23.937Z",
-      "productId": "nexus",
-      "productName": "Sonatype Nexus Repository",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 3.97.2 → 3.97.2-02",
-      "from": "3.97.2",
-      "to": "3.97.2-02"
-    },
-    {
-      "at": "2026-10-24T11:43:23.937Z",
-      "productId": "fluent-bit",
-      "productName": "Fluent Bit",
-      "category": "observability",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-24T11:43:23.937Z",
-      "productId": "nginx",
-      "productName": "nginx",
-      "category": "runtime",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-24T11:43:23.937Z",
-      "productId": "flutter",
-      "productName": "Flutter",
-      "category": "framework",
-      "kind": "new-version",
-      "message": "Latest 3.47.7 → 3.47.8",
-      "from": "3.47.7",
-      "to": "3.47.8"
-    },
-    {
-      "at": "2026-10-24T11:43:23.937Z",
-      "productId": "flutter",
-      "productName": "Flutter",
-      "category": "framework",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-24T11:43:23.937Z",
-      "productId": "ionic",
-      "productName": "Ionic Framework",
-      "category": "framework",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-24T11:43:23.937Z",
-      "productId": "fastapi",
-      "productName": "FastAPI",
-      "category": "framework",
-      "kind": "new-version",
-      "message": "Latest 0.161.1 → 0.162.0",
-      "from": "0.161.1",
-      "to": "0.162.0"
-    },
-    {
-      "at": "2026-10-24T11:43:23.937Z",
-      "productId": "fastapi",
-      "productName": "FastAPI",
-      "category": "framework",
-      "kind": "verdict-down",
-      "message": "Verdict HOLD → NO-GO",
-      "from": "HOLD",
-      "to": "NO-GO"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "docker-engine",
-      "productName": "Docker Engine",
-      "category": "container",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "argo-cd",
-      "productName": "Argo CD",
-      "category": "container",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "istio",
-      "productName": "Istio",
-      "category": "container",
-      "kind": "new-version",
-      "message": "Latest 1.31.2 → 1.31.3",
-      "from": "1.31.2",
-      "to": "1.31.3"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "etcd",
-      "productName": "etcd",
-      "category": "container",
-      "kind": "new-version",
-      "message": "Latest 3.7.2 → 3.7.3",
-      "from": "3.7.2",
-      "to": "3.7.3"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "etcd",
-      "productName": "etcd",
-      "category": "container",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "traefik",
-      "productName": "Traefik",
-      "category": "container",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "envoy",
-      "productName": "Envoy",
-      "category": "container",
-      "kind": "new-version",
-      "message": "Latest 1.40.0 → 1.40.1",
-      "from": "1.40.0",
-      "to": "1.40.1"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "gitlab",
-      "productName": "GitLab",
-      "category": "iac-cicd",
-      "kind": "eol-soon",
-      "message": "90 days of support left — plan the upgrade"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "gitlab-runner",
-      "productName": "GitLab Runner",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 19.5.0 → 19.5.1",
-      "from": "19.5.0",
-      "to": "19.5.1"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "gitlab-runner",
-      "productName": "GitLab Runner",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "gitlab-runner",
-      "productName": "GitLab Runner",
-      "category": "iac-cicd",
-      "kind": "eol-soon",
-      "message": "90 days of support left — plan the upgrade"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "actions-runner",
-      "productName": "GitHub Actions Runner",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 2.338.0 → 2.338.1",
-      "from": "2.338.0",
-      "to": "2.338.1"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "vault",
-      "productName": "HashiCorp Vault",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 2.2.0 → 2.2.1",
-      "from": "2.2.0",
-      "to": "2.2.1"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "vault",
-      "productName": "HashiCorp Vault",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "consul",
-      "productName": "Consul",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 2.0.4 → 2.1.0",
-      "from": "2.0.4",
-      "to": "2.1.0"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "consul",
-      "productName": "Consul",
-      "category": "iac-cicd",
-      "kind": "verdict-down",
-      "message": "Verdict GO → NO-GO",
-      "from": "GO",
-      "to": "NO-GO"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "packer",
-      "productName": "Packer",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 1.16.1 → 1.16.2",
-      "from": "1.16.1",
-      "to": "1.16.2"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "packer",
-      "productName": "Packer",
-      "category": "iac-cicd",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "tekton",
-      "productName": "Tekton Pipelines",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 1.17.0 → 1.17.1",
-      "from": "1.17.0",
-      "to": "1.17.1"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "nexus",
-      "productName": "Sonatype Nexus Repository",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 3.97.1-02 → 3.97.2",
-      "from": "3.97.1-02",
-      "to": "3.97.2"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "loki",
-      "productName": "Grafana Loki",
-      "category": "observability",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "spring-boot",
-      "productName": "Spring Boot",
-      "category": "runtime",
-      "kind": "new-version",
-      "message": "Latest 4.1.1 → 4.1.2",
-      "from": "4.1.1",
-      "to": "4.1.2"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "spring-boot",
-      "productName": "Spring Boot",
-      "category": "runtime",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "kafka",
-      "productName": "Apache Kafka",
-      "category": "runtime",
-      "kind": "new-version",
-      "message": "Latest 4.3.2 → 4.4.0",
-      "from": "4.3.2",
-      "to": "4.4.0"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "react-native",
-      "productName": "React Native",
-      "category": "framework",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-23T12:17:43.008Z",
-      "productId": "fastapi",
-      "productName": "FastAPI",
-      "category": "framework",
-      "kind": "new-version",
-      "message": "Latest 0.159.1 → 0.161.1",
-      "from": "0.159.1",
-      "to": "0.161.1"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "ubuntu",
-      "productName": "Ubuntu",
-      "category": "platform",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "argo-workflows",
-      "productName": "Argo Workflows",
-      "category": "container",
-      "kind": "new-version",
-      "message": "Latest 4.1.5 → 4.1.6",
-      "from": "4.1.5",
-      "to": "4.1.6"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "argo-workflows",
-      "productName": "Argo Workflows",
-      "category": "container",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "ceph",
-      "productName": "Ceph",
-      "category": "storage",
-      "kind": "new-version",
-      "message": "Latest 20.2.4 → 21.2.0",
-      "from": "20.2.4",
-      "to": "21.2.0"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "ceph",
-      "productName": "Ceph",
-      "category": "storage",
-      "kind": "verdict-down",
-      "message": "Verdict GO → NO-GO",
-      "from": "GO",
-      "to": "NO-GO"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "terraform",
-      "productName": "Terraform",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 1.16.6 → 1.17.0",
-      "from": "1.16.6",
-      "to": "1.17.0"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "terraform",
-      "productName": "Terraform",
-      "category": "iac-cicd",
-      "kind": "verdict-down",
-      "message": "Verdict GO → NO-GO",
-      "from": "GO",
-      "to": "NO-GO"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "opentofu",
-      "productName": "OpenTofu",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 1.13.1 → 1.13.2",
-      "from": "1.13.1",
-      "to": "1.13.2"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "opentofu",
-      "productName": "OpenTofu",
-      "category": "iac-cicd",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "gitlab",
-      "productName": "GitLab",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 19.5.0 → 19.5.1",
-      "from": "19.5.0",
-      "to": "19.5.1"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "gitlab",
-      "productName": "GitLab",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "prometheus",
-      "productName": "Prometheus",
-      "category": "observability",
-      "kind": "new-version",
-      "message": "Latest 3.15.0 → 3.15.1",
-      "from": "3.15.0",
-      "to": "3.15.1"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "fluent-bit",
-      "productName": "Fluent Bit",
-      "category": "observability",
-      "kind": "new-version",
-      "message": "Latest 5.1.4 → 5.1.5",
-      "from": "5.1.4",
-      "to": "5.1.5"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "fluent-bit",
-      "productName": "Fluent Bit",
-      "category": "observability",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "nodejs",
-      "productName": "Node.js",
-      "category": "runtime",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "python",
-      "productName": "Python",
-      "category": "runtime",
-      "kind": "new-version",
-      "message": "Latest 3.15.0 → 3.15.1",
-      "from": "3.15.0",
-      "to": "3.15.1"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "python",
-      "productName": "Python",
-      "category": "runtime",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → GO",
-      "from": "NO-GO",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "go",
-      "productName": "Go",
-      "category": "runtime",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-22T12:38:01.753Z",
-      "productId": "nginx",
-      "productName": "nginx",
-      "category": "runtime",
-      "kind": "new-version",
-      "message": "Latest 1.31.7 → 1.31.8",
-      "from": "1.31.7",
-      "to": "1.31.8"
     }
   ]
 }
