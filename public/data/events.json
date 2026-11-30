@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-11-29T16:06:18.326Z",
+  "updatedAt": "2026-11-30T20:03:12.739Z",
   "events": [
+    {
+      "at": "2026-11-30T20:03:12.739Z",
+      "productId": "traefik",
+      "productName": "Traefik",
+      "category": "container",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-11-30T20:03:12.739Z",
+      "productId": "opentofu",
+      "productName": "OpenTofu",
+      "category": "iac-cicd",
+      "kind": "new-version",
+      "message": "Latest 1.13.10 → 1.13.11",
+      "from": "1.13.10",
+      "to": "1.13.11"
+    },
+    {
+      "at": "2026-11-30T20:03:12.739Z",
+      "productId": "opentofu",
+      "productName": "OpenTofu",
+      "category": "iac-cicd",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-11-30T20:03:12.739Z",
+      "productId": "ansible-core",
+      "productName": "Ansible Core",
+      "category": "iac-cicd",
+      "kind": "new-version",
+      "message": "Latest 2.22.0 → 2.22.1",
+      "from": "2.22.0",
+      "to": "2.22.1"
+    },
+    {
+      "at": "2026-11-30T20:03:12.739Z",
+      "productId": "ansible-core",
+      "productName": "Ansible Core",
+      "category": "iac-cicd",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-30T20:03:12.739Z",
+      "productId": "tekton",
+      "productName": "Tekton Pipelines",
+      "category": "iac-cicd",
+      "kind": "new-version",
+      "message": "Latest 1.18.0 → 1.19.0",
+      "from": "1.18.0",
+      "to": "1.19.0"
+    },
+    {
+      "at": "2026-11-30T20:03:12.739Z",
+      "productId": "tekton",
+      "productName": "Tekton Pipelines",
+      "category": "iac-cicd",
+      "kind": "verdict-down",
+      "message": "Verdict HOLD → NO-GO",
+      "from": "HOLD",
+      "to": "NO-GO"
+    },
+    {
+      "at": "2026-11-30T20:03:12.739Z",
+      "productId": "loki",
+      "productName": "Grafana Loki",
+      "category": "observability",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-11-30T20:03:12.739Z",
+      "productId": "vector",
+      "productName": "Vector",
+      "category": "observability",
+      "kind": "new-version",
+      "message": "Latest 0.62.0 → 0.63.0",
+      "from": "0.62.0",
+      "to": "0.63.0"
+    },
+    {
+      "at": "2026-11-30T20:03:12.739Z",
+      "productId": "vector",
+      "productName": "Vector",
+      "category": "observability",
+      "kind": "verdict-down",
+      "message": "Verdict HOLD → NO-GO",
+      "from": "HOLD",
+      "to": "NO-GO"
+    },
+    {
+      "at": "2026-11-30T20:03:12.739Z",
+      "productId": "capacitor",
+      "productName": "Capacitor",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 8.6.3 → 9.0.0",
+      "from": "8.6.3",
+      "to": "9.0.0"
+    },
+    {
+      "at": "2026-11-30T20:03:12.739Z",
+      "productId": "capacitor",
+      "productName": "Capacitor",
+      "category": "framework",
+      "kind": "verdict-down",
+      "message": "Verdict GO → NO-GO",
+      "from": "GO",
+      "to": "NO-GO"
+    },
     {
       "at": "2026-11-29T16:06:18.326Z",
       "productId": "rocky-linux",
@@ -3866,126 +3986,6 @@
       "productId": "mysql",
       "productName": "MySQL",
       "category": "runtime",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-26T13:44:45.184Z",
-      "productId": "redis",
-      "productName": "Redis",
-      "category": "runtime",
-      "kind": "new-version",
-      "message": "Latest 8.10.2 → 8.10.3",
-      "from": "8.10.2",
-      "to": "8.10.3"
-    },
-    {
-      "at": "2026-10-26T13:44:45.184Z",
-      "productId": "redis",
-      "productName": "Redis",
-      "category": "runtime",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-26T13:44:45.184Z",
-      "productId": "rabbitmq",
-      "productName": "RabbitMQ",
-      "category": "runtime",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-25T12:13:03.840Z",
-      "productId": "argo-workflows",
-      "productName": "Argo Workflows",
-      "category": "container",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-25T12:13:03.840Z",
-      "productId": "etcd",
-      "productName": "etcd",
-      "category": "container",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-25T12:13:03.840Z",
-      "productId": "envoy",
-      "productName": "Envoy",
-      "category": "container",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-25T12:13:03.840Z",
-      "productId": "gitlab-runner",
-      "productName": "GitLab Runner",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-25T12:13:03.840Z",
-      "productId": "packer",
-      "productName": "Packer",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-25T12:13:03.840Z",
-      "productId": "temurin",
-      "productName": "Eclipse Temurin (JDK)",
-      "category": "runtime",
-      "kind": "new-version",
-      "message": "Latest 27+35 → 27.0.1.0.2+1",
-      "from": "27+35",
-      "to": "27.0.1.0.2+1"
-    },
-    {
-      "at": "2026-10-25T12:13:03.840Z",
-      "productId": "spring-boot",
-      "productName": "Spring Boot",
-      "category": "runtime",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-25T12:13:03.840Z",
-      "productId": "maui",
-      "productName": ".NET MAUI",
-      "category": "framework",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-25T12:13:03.840Z",
-      "productId": "tauri",
-      "productName": "Tauri",
-      "category": "framework",
       "kind": "verdict-up",
       "message": "Verdict HOLD → GO",
       "from": "HOLD",
