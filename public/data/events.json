@@ -1,6 +1,136 @@
 {
-  "updatedAt": "2026-11-30T20:03:12.739Z",
+  "updatedAt": "2026-12-02T04:10:55.783Z",
   "events": [
+    {
+      "at": "2026-12-02T04:10:55.783Z",
+      "productId": "nutanix-aos",
+      "productName": "Nutanix AOS",
+      "category": "platform",
+      "kind": "new-version",
+      "message": "Latest 7.6.0.11 → 7.6.0.13",
+      "from": "7.6.0.11",
+      "to": "7.6.0.13"
+    },
+    {
+      "at": "2026-12-02T04:10:55.783Z",
+      "productId": "nutanix-aos",
+      "productName": "Nutanix AOS",
+      "category": "platform",
+      "kind": "verdict-down",
+      "message": "Verdict HOLD → NO-GO",
+      "from": "HOLD",
+      "to": "NO-GO"
+    },
+    {
+      "at": "2026-12-02T04:10:55.783Z",
+      "productId": "veeam-backup",
+      "productName": "Veeam Backup & Replication",
+      "category": "platform",
+      "kind": "new-version",
+      "message": "Latest 13.1.2.57 → 13.2.0.193",
+      "from": "13.1.2.57",
+      "to": "13.2.0.193"
+    },
+    {
+      "at": "2026-12-02T04:10:55.783Z",
+      "productId": "veeam-backup",
+      "productName": "Veeam Backup & Replication",
+      "category": "platform",
+      "kind": "verdict-down",
+      "message": "Verdict GO → NO-GO",
+      "from": "GO",
+      "to": "NO-GO"
+    },
+    {
+      "at": "2026-12-02T04:10:55.783Z",
+      "productId": "argo-cd",
+      "productName": "Argo CD",
+      "category": "container",
+      "kind": "new-version",
+      "message": "Latest 3.6.3 → 3.6.4",
+      "from": "3.6.3",
+      "to": "3.6.4"
+    },
+    {
+      "at": "2026-12-02T04:10:55.783Z",
+      "productId": "argo-cd",
+      "productName": "Argo CD",
+      "category": "container",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-02T04:10:55.783Z",
+      "productId": "jenkins",
+      "productName": "Jenkins",
+      "category": "iac-cicd",
+      "kind": "new-version",
+      "message": "Latest 2.592 → 2.593",
+      "from": "2.592",
+      "to": "2.593"
+    },
+    {
+      "at": "2026-12-02T04:10:55.783Z",
+      "productId": "consul",
+      "productName": "Consul",
+      "category": "iac-cicd",
+      "kind": "new-version",
+      "message": "Latest 2.1.0 → 2.1.1",
+      "from": "2.1.0",
+      "to": "2.1.1"
+    },
+    {
+      "at": "2026-12-02T04:10:55.783Z",
+      "productId": "consul",
+      "productName": "Consul",
+      "category": "iac-cicd",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-02T04:10:55.783Z",
+      "productId": "otel-collector",
+      "productName": "OpenTelemetry Collector",
+      "category": "observability",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-02T04:10:55.783Z",
+      "productId": "nodejs",
+      "productName": "Node.js",
+      "category": "runtime",
+      "kind": "new-version",
+      "message": "Latest 26.13.1 → 26.14.0",
+      "from": "26.13.1",
+      "to": "26.14.0"
+    },
+    {
+      "at": "2026-12-02T04:10:55.783Z",
+      "productId": "nodejs",
+      "productName": "Node.js",
+      "category": "runtime",
+      "kind": "verdict-down",
+      "message": "Verdict GO → NO-GO",
+      "from": "GO",
+      "to": "NO-GO"
+    },
+    {
+      "at": "2026-12-02T04:10:55.783Z",
+      "productId": "mariadb",
+      "productName": "MariaDB",
+      "category": "runtime",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
     {
       "at": "2026-11-30T20:03:12.739Z",
       "productId": "traefik",
@@ -3860,136 +3990,6 @@
       "message": "Verdict GO → HOLD",
       "from": "GO",
       "to": "HOLD"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "vector",
-      "productName": "Vector",
-      "category": "observability",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "mysql",
-      "productName": "MySQL",
-      "category": "runtime",
-      "kind": "new-version",
-      "message": "Latest 26.7.0 → 26.10.0",
-      "from": "26.7.0",
-      "to": "26.10.0"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "mysql",
-      "productName": "MySQL",
-      "category": "runtime",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "valkey",
-      "productName": "Valkey",
-      "category": "runtime",
-      "kind": "new-version",
-      "message": "Latest 9.1.2 → 9.1.3",
-      "from": "9.1.2",
-      "to": "9.1.3"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "flutter",
-      "productName": "Flutter",
-      "category": "framework",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-26T13:44:45.184Z",
-      "productId": "cert-manager",
-      "productName": "cert-manager",
-      "category": "container",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-26T13:44:45.184Z",
-      "productId": "cilium",
-      "productName": "Cilium",
-      "category": "container",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-26T13:44:45.184Z",
-      "productId": "actions-runner",
-      "productName": "GitHub Actions Runner",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-26T13:44:45.184Z",
-      "productId": "vault",
-      "productName": "HashiCorp Vault",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-26T13:44:45.184Z",
-      "productId": "tekton",
-      "productName": "Tekton Pipelines",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-26T13:44:45.184Z",
-      "productId": "gitea",
-      "productName": "Gitea",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-26T13:44:45.184Z",
-      "productId": "python",
-      "productName": "Python",
-      "category": "runtime",
-      "kind": "new-version",
-      "message": "Latest 3.15.1 → 3.15.2",
-      "from": "3.15.1",
-      "to": "3.15.2"
-    },
-    {
-      "at": "2026-10-26T13:44:45.184Z",
-      "productId": "mysql",
-      "productName": "MySQL",
-      "category": "runtime",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
     }
   ]
 }
