@@ -1,6 +1,116 @@
 {
-  "updatedAt": "2026-12-02T04:10:55.783Z",
+  "updatedAt": "2026-12-03T08:49:58.405Z",
   "events": [
+    {
+      "at": "2026-12-03T08:49:58.405Z",
+      "productId": "containerd",
+      "productName": "containerd",
+      "category": "container",
+      "kind": "new-version",
+      "message": "Latest 2.4.2 → 2.4.3",
+      "from": "2.4.2",
+      "to": "2.4.3"
+    },
+    {
+      "at": "2026-12-03T08:49:58.405Z",
+      "productId": "containerd",
+      "productName": "containerd",
+      "category": "container",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-03T08:49:58.405Z",
+      "productId": "istio",
+      "productName": "Istio",
+      "category": "container",
+      "kind": "new-version",
+      "message": "Latest 1.32.0 → 1.32.1",
+      "from": "1.32.0",
+      "to": "1.32.1"
+    },
+    {
+      "at": "2026-12-03T08:49:58.405Z",
+      "productId": "terraform",
+      "productName": "Terraform",
+      "category": "iac-cicd",
+      "kind": "new-version",
+      "message": "Latest 1.17.2 → 1.17.3",
+      "from": "1.17.2",
+      "to": "1.17.3"
+    },
+    {
+      "at": "2026-12-03T08:49:58.405Z",
+      "productId": "terraform",
+      "productName": "Terraform",
+      "category": "iac-cicd",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-03T08:49:58.405Z",
+      "productId": "opentofu",
+      "productName": "OpenTofu",
+      "category": "iac-cicd",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-03T08:49:58.405Z",
+      "productId": "consul",
+      "productName": "Consul",
+      "category": "iac-cicd",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-03T08:49:58.405Z",
+      "productId": "haproxy",
+      "productName": "HAProxy",
+      "category": "runtime",
+      "kind": "new-version",
+      "message": "Latest 3.5-dev14 → 3.6-dev0",
+      "from": "3.5-dev14",
+      "to": "3.6-dev0"
+    },
+    {
+      "at": "2026-12-03T08:49:58.405Z",
+      "productId": "electron",
+      "productName": "Electron",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 45.5.0 → 45.6.0",
+      "from": "45.5.0",
+      "to": "45.6.0"
+    },
+    {
+      "at": "2026-12-03T08:49:58.405Z",
+      "productId": "ionic",
+      "productName": "Ionic Framework",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 9.0.14 → 9.0.15",
+      "from": "9.0.14",
+      "to": "9.0.15"
+    },
+    {
+      "at": "2026-12-03T08:49:58.405Z",
+      "productId": "ionic",
+      "productName": "Ionic Framework",
+      "category": "framework",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
     {
       "at": "2026-12-02T04:10:55.783Z",
       "productId": "nutanix-aos",
@@ -3880,116 +3990,6 @@
       "message": "Verdict GO → NO-GO",
       "from": "GO",
       "to": "NO-GO"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "ceph",
-      "productName": "Ceph",
-      "category": "storage",
-      "kind": "new-version",
-      "message": "Latest 21.2.0 → 20.2.4",
-      "from": "21.2.0",
-      "to": "20.2.4"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "ceph",
-      "productName": "Ceph",
-      "category": "storage",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → GO",
-      "from": "NO-GO",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "rook",
-      "productName": "Rook",
-      "category": "storage",
-      "kind": "new-version",
-      "message": "Latest 1.21.0 → 1.21.1",
-      "from": "1.21.0",
-      "to": "1.21.1"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "actions-runner",
-      "productName": "GitHub Actions Runner",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 2.338.1 → 2.338.2",
-      "from": "2.338.1",
-      "to": "2.338.2"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "actions-runner",
-      "productName": "GitHub Actions Runner",
-      "category": "iac-cicd",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "grafana",
-      "productName": "Grafana",
-      "category": "observability",
-      "kind": "new-version",
-      "message": "Latest 13.2.4 → 13.3.0",
-      "from": "13.2.4",
-      "to": "13.3.0"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "grafana",
-      "productName": "Grafana",
-      "category": "observability",
-      "kind": "verdict-down",
-      "message": "Verdict GO → NO-GO",
-      "from": "GO",
-      "to": "NO-GO"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "otel-collector",
-      "productName": "OpenTelemetry Collector",
-      "category": "observability",
-      "kind": "new-version",
-      "message": "Latest 0.163.0 → 0.164.0",
-      "from": "0.163.0",
-      "to": "0.164.0"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "otel-collector",
-      "productName": "OpenTelemetry Collector",
-      "category": "observability",
-      "kind": "verdict-down",
-      "message": "Verdict HOLD → NO-GO",
-      "from": "HOLD",
-      "to": "NO-GO"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "thanos",
-      "productName": "Thanos",
-      "category": "observability",
-      "kind": "new-version",
-      "message": "Latest 0.42.4 → 0.42.5",
-      "from": "0.42.4",
-      "to": "0.42.5"
-    },
-    {
-      "at": "2026-10-27T12:52:05.869Z",
-      "productId": "thanos",
-      "productName": "Thanos",
-      "category": "observability",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
     }
   ]
 }
