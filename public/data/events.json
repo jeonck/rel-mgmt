@@ -1,6 +1,126 @@
 {
-  "updatedAt": "2026-12-07T20:38:29.458Z",
+  "updatedAt": "2026-12-08T19:24:05.031Z",
   "events": [
+    {
+      "at": "2026-12-08T19:24:05.031Z",
+      "productId": "nutanix-aos",
+      "productName": "Nutanix AOS",
+      "category": "platform",
+      "kind": "new-version",
+      "message": "Latest 7.6.0.13 → 7.6.1",
+      "from": "7.6.0.13",
+      "to": "7.6.1"
+    },
+    {
+      "at": "2026-12-08T19:24:05.031Z",
+      "productId": "nutanix-aos",
+      "productName": "Nutanix AOS",
+      "category": "platform",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-08T19:24:05.031Z",
+      "productId": "veeam-backup",
+      "productName": "Veeam Backup & Replication",
+      "category": "platform",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-08T19:24:05.031Z",
+      "productId": "traefik",
+      "productName": "Traefik",
+      "category": "container",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-08T19:24:05.031Z",
+      "productId": "grafana",
+      "productName": "Grafana",
+      "category": "observability",
+      "kind": "new-version",
+      "message": "Latest 13.3.2 → 13.4.0",
+      "from": "13.3.2",
+      "to": "13.4.0"
+    },
+    {
+      "at": "2026-12-08T19:24:05.031Z",
+      "productId": "grafana",
+      "productName": "Grafana",
+      "category": "observability",
+      "kind": "verdict-down",
+      "message": "Verdict GO → NO-GO",
+      "from": "GO",
+      "to": "NO-GO"
+    },
+    {
+      "at": "2026-12-08T19:24:05.031Z",
+      "productId": "python",
+      "productName": "Python",
+      "category": "runtime",
+      "kind": "new-version",
+      "message": "Latest 3.15.2 → 3.15.3",
+      "from": "3.15.2",
+      "to": "3.15.3"
+    },
+    {
+      "at": "2026-12-08T19:24:05.031Z",
+      "productId": "redis",
+      "productName": "Redis",
+      "category": "runtime",
+      "kind": "new-version",
+      "message": "Latest 8.12.1 → 8.12.2",
+      "from": "8.12.1",
+      "to": "8.12.2"
+    },
+    {
+      "at": "2026-12-08T19:24:05.031Z",
+      "productId": "redis",
+      "productName": "Redis",
+      "category": "runtime",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-08T19:24:05.031Z",
+      "productId": "electron",
+      "productName": "Electron",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 45.6.1 → 45.6.2",
+      "from": "45.6.1",
+      "to": "45.6.2"
+    },
+    {
+      "at": "2026-12-08T19:24:05.031Z",
+      "productId": "flutter",
+      "productName": "Flutter",
+      "category": "framework",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-08T19:24:05.031Z",
+      "productId": "fastapi",
+      "productName": "FastAPI",
+      "category": "framework",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
     {
       "at": "2026-12-07T20:38:29.458Z",
       "productId": "nutanix-aos",
@@ -3870,126 +3990,6 @@
       "message": "Latest 3.7.16 → 3.7.17",
       "from": "3.7.16",
       "to": "3.7.17"
-    },
-    {
-      "at": "2026-10-30T13:43:06.409Z",
-      "productId": "traefik",
-      "productName": "Traefik",
-      "category": "container",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-30T13:43:06.409Z",
-      "productId": "rook",
-      "productName": "Rook",
-      "category": "storage",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-30T13:43:06.409Z",
-      "productId": "opentofu",
-      "productName": "OpenTofu",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 1.13.2 → 1.13.5",
-      "from": "1.13.2",
-      "to": "1.13.5"
-    },
-    {
-      "at": "2026-10-30T13:43:06.409Z",
-      "productId": "opentofu",
-      "productName": "OpenTofu",
-      "category": "iac-cicd",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-30T13:43:06.409Z",
-      "productId": "actions-runner",
-      "productName": "GitHub Actions Runner",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-30T13:43:06.409Z",
-      "productId": "consul",
-      "productName": "Consul",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-30T13:43:06.409Z",
-      "productId": "nomad",
-      "productName": "Nomad",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 2.1.0 → 2.1.1",
-      "from": "2.1.0",
-      "to": "2.1.1"
-    },
-    {
-      "at": "2026-10-30T13:43:06.409Z",
-      "productId": "nomad",
-      "productName": "Nomad",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-10-30T13:43:06.409Z",
-      "productId": "tekton",
-      "productName": "Tekton Pipelines",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 1.17.1 → 1.18.0",
-      "from": "1.17.1",
-      "to": "1.18.0"
-    },
-    {
-      "at": "2026-10-30T13:43:06.409Z",
-      "productId": "tekton",
-      "productName": "Tekton Pipelines",
-      "category": "iac-cicd",
-      "kind": "verdict-down",
-      "message": "Verdict GO → NO-GO",
-      "from": "GO",
-      "to": "NO-GO"
-    },
-    {
-      "at": "2026-10-30T13:43:06.409Z",
-      "productId": "thanos",
-      "productName": "Thanos",
-      "category": "observability",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-10-30T13:43:06.409Z",
-      "productId": "vector",
-      "productName": "Vector",
-      "category": "observability",
-      "kind": "new-version",
-      "message": "Latest 0.60.0 → 0.61.0",
-      "from": "0.60.0",
-      "to": "0.61.0"
     }
   ]
 }
