@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-12T00:18:24.577Z",
+  "updatedAt": "2026-12-12T22:58:29.679Z",
   "events": [
+    {
+      "at": "2026-12-12T22:58:29.679Z",
+      "productId": "rook",
+      "productName": "Rook",
+      "category": "storage",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-12T22:58:29.679Z",
+      "productId": "nexus",
+      "productName": "Sonatype Nexus Repository",
+      "category": "iac-cicd",
+      "kind": "new-version",
+      "message": "Latest 3.98.1-01 → 3.99.2-01",
+      "from": "3.98.1-01",
+      "to": "3.99.2-01"
+    },
+    {
+      "at": "2026-12-12T22:58:29.679Z",
+      "productId": "tauri",
+      "productName": "Tauri",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 2.13.0 → 2.13.1",
+      "from": "2.13.0",
+      "to": "2.13.1"
+    },
+    {
+      "at": "2026-12-12T22:58:29.679Z",
+      "productId": "msexchange",
+      "productName": "Microsoft Exchange Server",
+      "category": "enterprise",
+      "kind": "new-version",
+      "message": "Latest 15.2.2562.58 → 15.02.2956.6",
+      "from": "15.2.2562.58",
+      "to": "15.02.2956.6"
+    },
+    {
+      "at": "2026-12-12T22:58:29.679Z",
+      "productId": "jira-software",
+      "productName": "Jira Software (Data Center)",
+      "category": "enterprise",
+      "kind": "new-version",
+      "message": "Latest 11.3.15 → 12.0.0",
+      "from": "11.3.15",
+      "to": "12.0.0"
+    },
+    {
+      "at": "2026-12-12T22:58:29.679Z",
+      "productId": "jira-software",
+      "productName": "Jira Software (Data Center)",
+      "category": "enterprise",
+      "kind": "verdict-down",
+      "message": "Verdict GO → NO-GO",
+      "from": "GO",
+      "to": "NO-GO"
+    },
     {
       "at": "2026-12-12T00:18:24.577Z",
       "productId": "docker-engine",
@@ -3904,66 +3964,6 @@
       "message": "Verdict GO → NO-GO",
       "from": "GO",
       "to": "NO-GO"
-    },
-    {
-      "at": "2026-11-09T16:59:23.718Z",
-      "productId": "rook",
-      "productName": "Rook",
-      "category": "storage",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-11-09T16:59:23.718Z",
-      "productId": "ansible-core",
-      "productName": "Ansible Core",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-11-09T16:59:23.718Z",
-      "productId": "nexus",
-      "productName": "Sonatype Nexus Repository",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-11-09T16:59:23.718Z",
-      "productId": "fluent-bit",
-      "productName": "Fluent Bit",
-      "category": "observability",
-      "kind": "new-version",
-      "message": "Latest 5.1.5 → 5.2.0",
-      "from": "5.1.5",
-      "to": "5.2.0"
-    },
-    {
-      "at": "2026-11-09T16:59:23.718Z",
-      "productId": "fluent-bit",
-      "productName": "Fluent Bit",
-      "category": "observability",
-      "kind": "verdict-down",
-      "message": "Verdict GO → NO-GO",
-      "from": "GO",
-      "to": "NO-GO"
-    },
-    {
-      "at": "2026-11-09T16:59:23.718Z",
-      "productId": "apache-http-server",
-      "productName": "Apache HTTP Server",
-      "category": "runtime",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
     }
   ]
 }
