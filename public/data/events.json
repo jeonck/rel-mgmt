@@ -1,6 +1,106 @@
 {
-  "updatedAt": "2026-12-12T22:58:29.679Z",
+  "updatedAt": "2026-12-13T22:42:41.747Z",
   "events": [
+    {
+      "at": "2026-12-13T22:42:41.747Z",
+      "productId": "containerd",
+      "productName": "containerd",
+      "category": "container",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-13T22:42:41.747Z",
+      "productId": "docker-engine",
+      "productName": "Docker Engine",
+      "category": "container",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-13T22:42:41.747Z",
+      "productId": "argo-cd",
+      "productName": "Argo CD",
+      "category": "container",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-13T22:42:41.747Z",
+      "productId": "traefik",
+      "productName": "Traefik",
+      "category": "container",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-13T22:42:41.747Z",
+      "productId": "flux",
+      "productName": "Flux CD",
+      "category": "container",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-13T22:42:41.747Z",
+      "productId": "temurin",
+      "productName": "Eclipse Temurin (JDK)",
+      "category": "runtime",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-13T22:42:41.747Z",
+      "productId": "tomcat",
+      "productName": "Apache Tomcat",
+      "category": "runtime",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-13T22:42:41.747Z",
+      "productId": "apache-http-server",
+      "productName": "Apache HTTP Server",
+      "category": "runtime",
+      "kind": "new-version",
+      "message": "Latest 2.4.71 → 2.4.72",
+      "from": "2.4.71",
+      "to": "2.4.72"
+    },
+    {
+      "at": "2026-12-13T22:42:41.747Z",
+      "productId": "confluence",
+      "productName": "Confluence (Data Center)",
+      "category": "enterprise",
+      "kind": "new-version",
+      "message": "Latest 11.0.1 → 11.1.0",
+      "from": "11.0.1",
+      "to": "11.1.0"
+    },
+    {
+      "at": "2026-12-13T22:42:41.747Z",
+      "productId": "confluence",
+      "productName": "Confluence (Data Center)",
+      "category": "enterprise",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
     {
       "at": "2026-12-12T22:58:29.679Z",
       "productId": "rook",
@@ -3864,106 +3964,6 @@
       "message": "Latest 1.31.4 → 1.32.0",
       "from": "1.31.4",
       "to": "1.32.0"
-    },
-    {
-      "at": "2026-11-10T15:19:13.924Z",
-      "productId": "istio",
-      "productName": "Istio",
-      "category": "container",
-      "kind": "verdict-down",
-      "message": "Verdict HOLD → NO-GO",
-      "from": "HOLD",
-      "to": "NO-GO"
-    },
-    {
-      "at": "2026-11-10T15:19:13.924Z",
-      "productId": "traefik",
-      "productName": "Traefik",
-      "category": "container",
-      "kind": "new-version",
-      "message": "Latest 3.7.17 → 3.7.18",
-      "from": "3.7.17",
-      "to": "3.7.18"
-    },
-    {
-      "at": "2026-11-10T15:19:13.924Z",
-      "productId": "traefik",
-      "productName": "Traefik",
-      "category": "container",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-11-10T15:19:13.924Z",
-      "productId": "tomcat",
-      "productName": "Apache Tomcat",
-      "category": "runtime",
-      "kind": "new-version",
-      "message": "Latest 11.0.27 → 11.0.29",
-      "from": "11.0.27",
-      "to": "11.0.29"
-    },
-    {
-      "at": "2026-11-10T15:19:13.924Z",
-      "productId": "tomcat",
-      "productName": "Apache Tomcat",
-      "category": "runtime",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-11-10T15:19:13.924Z",
-      "productId": "maui",
-      "productName": ".NET MAUI",
-      "category": "framework",
-      "kind": "new-version",
-      "message": "Latest 10.0.120 → 10.0.130",
-      "from": "10.0.120",
-      "to": "10.0.130"
-    },
-    {
-      "at": "2026-11-10T15:19:13.924Z",
-      "productId": "maui",
-      "productName": ".NET MAUI",
-      "category": "framework",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-11-10T15:19:13.924Z",
-      "productId": "fastapi",
-      "productName": "FastAPI",
-      "category": "framework",
-      "kind": "new-version",
-      "message": "Latest 0.162.2 → 0.162.3",
-      "from": "0.162.2",
-      "to": "0.162.3"
-    },
-    {
-      "at": "2026-11-09T16:59:23.718Z",
-      "productId": "harbor",
-      "productName": "Harbor",
-      "category": "container",
-      "kind": "new-version",
-      "message": "Latest 2.15.4 → 2.16.0",
-      "from": "2.15.4",
-      "to": "2.16.0"
-    },
-    {
-      "at": "2026-11-09T16:59:23.718Z",
-      "productId": "harbor",
-      "productName": "Harbor",
-      "category": "container",
-      "kind": "verdict-down",
-      "message": "Verdict GO → NO-GO",
-      "from": "GO",
-      "to": "NO-GO"
     }
   ]
 }
