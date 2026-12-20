@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-19T13:00:36.563Z",
+  "updatedAt": "2026-12-20T13:07:18.570Z",
   "events": [
+    {
+      "at": "2026-12-20T13:07:18.570Z",
+      "productId": "istio",
+      "productName": "Istio",
+      "category": "container",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-20T13:07:18.570Z",
+      "productId": "traefik",
+      "productName": "Traefik",
+      "category": "container",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-20T13:07:18.570Z",
+      "productId": "cilium",
+      "productName": "Cilium",
+      "category": "container",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-20T13:07:18.570Z",
+      "productId": "opentofu",
+      "productName": "OpenTofu",
+      "category": "iac-cicd",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-20T13:07:18.570Z",
+      "productId": "actions-runner",
+      "productName": "GitHub Actions Runner",
+      "category": "iac-cicd",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-20T13:07:18.570Z",
+      "productId": "oracle-database",
+      "productName": "Oracle Database",
+      "category": "runtime",
+      "kind": "new-version",
+      "message": "Latest 23 → 23.26.4",
+      "from": "23",
+      "to": "23.26.4"
+    },
+    {
+      "at": "2026-12-20T13:07:18.570Z",
+      "productId": "msexchange",
+      "productName": "Microsoft Exchange Server",
+      "category": "enterprise",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
     {
       "at": "2026-12-19T13:00:36.563Z",
       "productId": "argo-workflows",
@@ -3892,76 +3962,6 @@
       "message": "Verdict GO → HOLD",
       "from": "GO",
       "to": "HOLD"
-    },
-    {
-      "at": "2026-11-17T16:35:06.942Z",
-      "productId": "istio",
-      "productName": "Istio",
-      "category": "container",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-11-17T16:35:06.942Z",
-      "productId": "harbor",
-      "productName": "Harbor",
-      "category": "container",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-11-17T16:35:06.942Z",
-      "productId": "cilium",
-      "productName": "Cilium",
-      "category": "container",
-      "kind": "new-version",
-      "message": "Latest 1.20.4 → 1.20.5",
-      "from": "1.20.4",
-      "to": "1.20.5"
-    },
-    {
-      "at": "2026-11-17T16:35:06.942Z",
-      "productId": "cilium",
-      "productName": "Cilium",
-      "category": "container",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-11-17T16:35:06.942Z",
-      "productId": "vector",
-      "productName": "Vector",
-      "category": "observability",
-      "kind": "new-version",
-      "message": "Latest 0.61.0 → 0.62.0",
-      "from": "0.61.0",
-      "to": "0.62.0"
-    },
-    {
-      "at": "2026-11-17T16:35:06.942Z",
-      "productId": "vector",
-      "productName": "Vector",
-      "category": "observability",
-      "kind": "verdict-down",
-      "message": "Verdict HOLD → NO-GO",
-      "from": "HOLD",
-      "to": "NO-GO"
-    },
-    {
-      "at": "2026-11-17T16:35:06.942Z",
-      "productId": "rabbitmq",
-      "productName": "RabbitMQ",
-      "category": "runtime",
-      "kind": "new-version",
-      "message": "Latest 4.4.0 → 4.4.1",
-      "from": "4.4.0",
-      "to": "4.4.1"
     }
   ]
 }
