@@ -1,6 +1,96 @@
 {
-  "updatedAt": "2026-12-21T16:43:53.047Z",
+  "updatedAt": "2026-12-22T14:51:37.425Z",
   "events": [
+    {
+      "at": "2026-12-22T14:51:37.425Z",
+      "productId": "rook",
+      "productName": "Rook",
+      "category": "storage",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-22T14:51:37.425Z",
+      "productId": "jenkins",
+      "productName": "Jenkins",
+      "category": "iac-cicd",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-22T14:51:37.425Z",
+      "productId": "vault",
+      "productName": "HashiCorp Vault",
+      "category": "iac-cicd",
+      "kind": "new-version",
+      "message": "Latest 2.2.2 → 2.2.3",
+      "from": "2.2.2",
+      "to": "2.2.3"
+    },
+    {
+      "at": "2026-12-22T14:51:37.425Z",
+      "productId": "vault",
+      "productName": "HashiCorp Vault",
+      "category": "iac-cicd",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-22T14:51:37.425Z",
+      "productId": "grafana",
+      "productName": "Grafana",
+      "category": "observability",
+      "kind": "new-version",
+      "message": "Latest 13.4.0 → 13.4.1",
+      "from": "13.4.0",
+      "to": "13.4.1"
+    },
+    {
+      "at": "2026-12-22T14:51:37.425Z",
+      "productId": "grafana",
+      "productName": "Grafana",
+      "category": "observability",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-22T14:51:37.425Z",
+      "productId": "vector",
+      "productName": "Vector",
+      "category": "observability",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-22T14:51:37.425Z",
+      "productId": "flutter",
+      "productName": "Flutter",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 3.50.3 → 3.50.4",
+      "from": "3.50.3",
+      "to": "3.50.4"
+    },
+    {
+      "at": "2026-12-22T14:51:37.425Z",
+      "productId": "flutter",
+      "productName": "Flutter",
+      "category": "framework",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
     {
       "at": "2026-12-21T16:43:53.047Z",
       "productId": "argo-workflows",
@@ -3872,96 +3962,6 @@
       "message": "Verdict NO-GO → HOLD",
       "from": "NO-GO",
       "to": "HOLD"
-    },
-    {
-      "at": "2026-11-18T16:03:36.164Z",
-      "productId": "podman",
-      "productName": "Podman",
-      "category": "container",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-11-18T16:03:36.164Z",
-      "productId": "jenkins",
-      "productName": "Jenkins",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 2.590 → 2.591",
-      "from": "2.590",
-      "to": "2.591"
-    },
-    {
-      "at": "2026-11-18T16:03:36.164Z",
-      "productId": "gitlab",
-      "productName": "GitLab",
-      "category": "iac-cicd",
-      "kind": "new-version",
-      "message": "Latest 19.5.5 → 19.5.6",
-      "from": "19.5.5",
-      "to": "19.5.6"
-    },
-    {
-      "at": "2026-11-18T16:03:36.164Z",
-      "productId": "gitlab",
-      "productName": "GitLab",
-      "category": "iac-cicd",
-      "kind": "verdict-down",
-      "message": "Verdict HOLD → NO-GO",
-      "from": "HOLD",
-      "to": "NO-GO"
-    },
-    {
-      "at": "2026-11-18T16:03:36.164Z",
-      "productId": "opensearch",
-      "productName": "OpenSearch",
-      "category": "observability",
-      "kind": "new-version",
-      "message": "Latest 3.9.0 → 3.10.0",
-      "from": "3.9.0",
-      "to": "3.10.0"
-    },
-    {
-      "at": "2026-11-18T16:03:36.164Z",
-      "productId": "opensearch",
-      "productName": "OpenSearch",
-      "category": "observability",
-      "kind": "verdict-down",
-      "message": "Verdict GO → NO-GO",
-      "from": "GO",
-      "to": "NO-GO"
-    },
-    {
-      "at": "2026-11-18T16:03:36.164Z",
-      "productId": "haproxy",
-      "productName": "HAProxy",
-      "category": "runtime",
-      "kind": "new-version",
-      "message": "Latest 3.5-dev12 → 3.5-dev13",
-      "from": "3.5-dev12",
-      "to": "3.5-dev13"
-    },
-    {
-      "at": "2026-11-18T16:03:36.164Z",
-      "productId": "electron",
-      "productName": "Electron",
-      "category": "framework",
-      "kind": "new-version",
-      "message": "Latest 45.3.3 → 45.3.4",
-      "from": "45.3.3",
-      "to": "45.3.4"
-    },
-    {
-      "at": "2026-11-18T16:03:36.164Z",
-      "productId": "ionic",
-      "productName": "Ionic Framework",
-      "category": "framework",
-      "kind": "new-version",
-      "message": "Latest 9.0.11 → 9.0.12",
-      "from": "9.0.11",
-      "to": "9.0.12"
     }
   ]
 }
