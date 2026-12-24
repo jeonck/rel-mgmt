@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-23T14:43:04.609Z",
+  "updatedAt": "2026-12-24T14:43:08.505Z",
   "events": [
+    {
+      "at": "2026-12-24T14:43:08.505Z",
+      "productId": "cert-manager",
+      "productName": "cert-manager",
+      "category": "container",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-24T14:43:08.505Z",
+      "productId": "vault",
+      "productName": "HashiCorp Vault",
+      "category": "iac-cicd",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-24T14:43:08.505Z",
+      "productId": "haproxy",
+      "productName": "HAProxy",
+      "category": "runtime",
+      "kind": "new-version",
+      "message": "Latest 3.6-dev1 → 3.6-dev2",
+      "from": "3.6-dev1",
+      "to": "3.6-dev2"
+    },
+    {
+      "at": "2026-12-24T14:43:08.505Z",
+      "productId": "ionic",
+      "productName": "Ionic Framework",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 9.1.1 → 9.1.2",
+      "from": "9.1.1",
+      "to": "9.1.2"
+    },
+    {
+      "at": "2026-12-24T14:43:08.505Z",
+      "productId": "ionic",
+      "productName": "Ionic Framework",
+      "category": "framework",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-24T14:43:08.505Z",
+      "productId": "fastapi",
+      "productName": "FastAPI",
+      "category": "framework",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
     {
       "at": "2026-12-23T14:43:04.609Z",
       "productId": "citrix-vad",
@@ -3898,66 +3958,6 @@
       "productId": "nginx",
       "productName": "nginx",
       "category": "runtime",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-11-20T15:50:29.232Z",
-      "productId": "flutter",
-      "productName": "Flutter",
-      "category": "framework",
-      "kind": "new-version",
-      "message": "Latest 3.50.0 → 3.50.1",
-      "from": "3.50.0",
-      "to": "3.50.1"
-    },
-    {
-      "at": "2026-11-20T15:50:29.232Z",
-      "productId": "ionic",
-      "productName": "Ionic Framework",
-      "category": "framework",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-11-19T16:10:41.162Z",
-      "productId": "argo-cd",
-      "productName": "Argo CD",
-      "category": "container",
-      "kind": "new-version",
-      "message": "Latest 3.6.1 → 3.6.2",
-      "from": "3.6.1",
-      "to": "3.6.2"
-    },
-    {
-      "at": "2026-11-19T16:10:41.162Z",
-      "productId": "argo-cd",
-      "productName": "Argo CD",
-      "category": "container",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-11-19T16:10:41.162Z",
-      "productId": "etcd",
-      "productName": "etcd",
-      "category": "container",
-      "kind": "new-version",
-      "message": "Latest 3.7.3 → 3.7.4",
-      "from": "3.7.3",
-      "to": "3.7.4"
-    },
-    {
-      "at": "2026-11-19T16:10:41.162Z",
-      "productId": "etcd",
-      "productName": "etcd",
-      "category": "container",
       "kind": "verdict-down",
       "message": "Verdict GO → HOLD",
       "from": "GO",
