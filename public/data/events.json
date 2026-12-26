@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-25T14:36:39.917Z",
+  "updatedAt": "2026-12-26T14:00:39.761Z",
   "events": [
+    {
+      "at": "2026-12-26T14:00:39.761Z",
+      "productId": "ionic",
+      "productName": "Ionic Framework",
+      "category": "framework",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-26T14:00:39.761Z",
+      "productId": "capacitor",
+      "productName": "Capacitor",
+      "category": "framework",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-26T14:00:39.761Z",
+      "productId": "fastapi",
+      "productName": "FastAPI",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 0.168.4 → 0.168.5",
+      "from": "0.168.4",
+      "to": "0.168.5"
+    },
+    {
+      "at": "2026-12-26T14:00:39.761Z",
+      "productId": "fastapi",
+      "productName": "FastAPI",
+      "category": "framework",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
     {
       "at": "2026-12-25T14:36:39.917Z",
       "productId": "opentofu",
@@ -3922,46 +3962,6 @@
       "message": "Latest 19.5.3 → 19.6.0",
       "from": "19.5.3",
       "to": "19.6.0"
-    },
-    {
-      "at": "2026-11-20T15:50:29.232Z",
-      "productId": "gitlab-runner",
-      "productName": "GitLab Runner",
-      "category": "iac-cicd",
-      "kind": "verdict-down",
-      "message": "Verdict HOLD → NO-GO",
-      "from": "HOLD",
-      "to": "NO-GO"
-    },
-    {
-      "at": "2026-11-20T15:50:29.232Z",
-      "productId": "consul",
-      "productName": "Consul",
-      "category": "iac-cicd",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-11-20T15:50:29.232Z",
-      "productId": "temurin",
-      "productName": "Eclipse Temurin (JDK)",
-      "category": "runtime",
-      "kind": "new-version",
-      "message": "Latest 27.0.1.0.2+1 → 27.0.1.1+4",
-      "from": "27.0.1.0.2+1",
-      "to": "27.0.1.1+4"
-    },
-    {
-      "at": "2026-11-20T15:50:29.232Z",
-      "productId": "temurin",
-      "productName": "Eclipse Temurin (JDK)",
-      "category": "runtime",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
     }
   ]
 }
