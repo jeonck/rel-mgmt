@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-27T14:18:54.512Z",
+  "updatedAt": "2026-12-28T17:36:09.239Z",
   "events": [
+    {
+      "at": "2026-12-28T17:36:09.239Z",
+      "productId": "gitea",
+      "productName": "Gitea",
+      "category": "iac-cicd",
+      "kind": "new-version",
+      "message": "Latest 28.5.0 → 29.0.0",
+      "from": "28.5.0",
+      "to": "29.0.0"
+    },
+    {
+      "at": "2026-12-28T17:36:09.239Z",
+      "productId": "gitea",
+      "productName": "Gitea",
+      "category": "iac-cicd",
+      "kind": "verdict-down",
+      "message": "Verdict HOLD → NO-GO",
+      "from": "HOLD",
+      "to": "NO-GO"
+    },
+    {
+      "at": "2026-12-28T17:36:09.239Z",
+      "productId": "electron",
+      "productName": "Electron",
+      "category": "framework",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-28T17:36:09.239Z",
+      "productId": "fastapi",
+      "productName": "FastAPI",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 0.169.0 → 0.170.0",
+      "from": "0.169.0",
+      "to": "0.170.0"
+    },
     {
       "at": "2026-12-27T14:18:54.512Z",
       "productId": "fastapi",
@@ -3922,46 +3962,6 @@
       "message": "Verdict GO → HOLD",
       "from": "GO",
       "to": "HOLD"
-    },
-    {
-      "at": "2026-11-22T16:05:03.474Z",
-      "productId": "tauri",
-      "productName": "Tauri",
-      "category": "framework",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-11-20T15:50:29.232Z",
-      "productId": "docker-engine",
-      "productName": "Docker Engine",
-      "category": "container",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-11-20T15:50:29.232Z",
-      "productId": "flux",
-      "productName": "Flux CD",
-      "category": "container",
-      "kind": "new-version",
-      "message": "Latest 2.10.0 → 2.10.1",
-      "from": "2.10.0",
-      "to": "2.10.1"
-    },
-    {
-      "at": "2026-11-20T15:50:29.232Z",
-      "productId": "cilium",
-      "productName": "Cilium",
-      "category": "container",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
     }
   ]
 }
