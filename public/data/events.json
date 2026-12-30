@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-29T15:40:39.432Z",
+  "updatedAt": "2026-12-30T14:56:22.956Z",
   "events": [
+    {
+      "at": "2026-12-30T14:56:22.956Z",
+      "productId": "big-ip",
+      "productName": "F5 BIG-IP",
+      "category": "platform",
+      "kind": "new-version",
+      "message": "Latest 21.1.0 → 21.1.1",
+      "from": "21.1.0",
+      "to": "21.1.1"
+    },
+    {
+      "at": "2026-12-30T14:56:22.956Z",
+      "productId": "electron",
+      "productName": "Electron",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 45.8.2 → 45.8.3",
+      "from": "45.8.2",
+      "to": "45.8.3"
+    },
+    {
+      "at": "2026-12-30T14:56:22.956Z",
+      "productId": "electron",
+      "productName": "Electron",
+      "category": "framework",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-30T14:56:22.956Z",
+      "productId": "fastapi",
+      "productName": "FastAPI",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 0.170.2 → 0.170.6",
+      "from": "0.170.2",
+      "to": "0.170.6"
+    },
     {
       "at": "2026-12-29T15:40:39.432Z",
       "productId": "opentofu",
@@ -3922,46 +3962,6 @@
       "message": "Latest 26.1 → 26.2",
       "from": "26.1",
       "to": "26.2"
-    },
-    {
-      "at": "2026-11-22T16:05:03.474Z",
-      "productId": "cisco-ios-xe",
-      "productName": "Cisco IOS XE",
-      "category": "platform",
-      "kind": "verdict-down",
-      "message": "Verdict GO → HOLD",
-      "from": "GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-11-22T16:05:03.474Z",
-      "productId": "argo-cd",
-      "productName": "Argo CD",
-      "category": "container",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-11-22T16:05:03.474Z",
-      "productId": "etcd",
-      "productName": "etcd",
-      "category": "container",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-11-22T16:05:03.474Z",
-      "productId": "redis",
-      "productName": "Redis",
-      "category": "runtime",
-      "kind": "new-version",
-      "message": "Latest 8.10.3 → 8.12.0",
-      "from": "8.10.3",
-      "to": "8.12.0"
     }
   ]
 }
