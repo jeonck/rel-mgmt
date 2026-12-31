@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-30T14:56:22.956Z",
+  "updatedAt": "2026-12-31T15:09:13.234Z",
   "events": [
+    {
+      "at": "2026-12-31T15:09:13.234Z",
+      "productId": "opentofu",
+      "productName": "OpenTofu",
+      "category": "iac-cicd",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2026-12-31T15:09:13.234Z",
+      "productId": "keycloak",
+      "productName": "Keycloak",
+      "category": "iac-cicd",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-31T15:09:13.234Z",
+      "productId": "mariadb",
+      "productName": "MariaDB",
+      "category": "runtime",
+      "kind": "eol-soon",
+      "message": "90 days of support left — plan the upgrade"
+    },
+    {
+      "at": "2026-12-31T15:09:13.234Z",
+      "productId": "haproxy",
+      "productName": "HAProxy",
+      "category": "runtime",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2026-12-31T15:09:13.234Z",
+      "productId": "fastapi",
+      "productName": "FastAPI",
+      "category": "framework",
+      "kind": "new-version",
+      "message": "Latest 0.170.6 → 0.170.9",
+      "from": "0.170.6",
+      "to": "0.170.9"
+    },
     {
       "at": "2026-12-30T14:56:22.956Z",
       "productId": "big-ip",
@@ -3912,56 +3960,6 @@
       "message": "Latest 6.12.0 → 6.12.1",
       "from": "6.12.0",
       "to": "6.12.1"
-    },
-    {
-      "at": "2026-11-29T16:06:18.326Z",
-      "productId": "qt",
-      "productName": "Qt",
-      "category": "framework",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-11-29T16:06:18.326Z",
-      "productId": "fastapi",
-      "productName": "FastAPI",
-      "category": "framework",
-      "kind": "verdict-up",
-      "message": "Verdict NO-GO → HOLD",
-      "from": "NO-GO",
-      "to": "HOLD"
-    },
-    {
-      "at": "2026-11-29T16:06:18.326Z",
-      "productId": "jira-software",
-      "productName": "Jira Software (Data Center)",
-      "category": "enterprise",
-      "kind": "new-version",
-      "message": "Latest 11.3.13 → 11.3.14",
-      "from": "11.3.13",
-      "to": "11.3.14"
-    },
-    {
-      "at": "2026-11-22T16:05:03.474Z",
-      "productId": "esxi",
-      "productName": "VMware ESXi",
-      "category": "platform",
-      "kind": "new-version",
-      "message": "Latest 9.1.1.0 → 9.1.1.0100",
-      "from": "9.1.1.0",
-      "to": "9.1.1.0100"
-    },
-    {
-      "at": "2026-11-22T16:05:03.474Z",
-      "productId": "cisco-ios-xe",
-      "productName": "Cisco IOS XE",
-      "category": "platform",
-      "kind": "new-version",
-      "message": "Latest 26.1 → 26.2",
-      "from": "26.1",
-      "to": "26.2"
     }
   ]
 }
