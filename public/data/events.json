@@ -1,6 +1,64 @@
 {
-  "updatedAt": "2026-12-31T15:09:13.234Z",
+  "updatedAt": "2027-01-01T15:40:32.228Z",
   "events": [
+    {
+      "at": "2027-01-01T15:40:32.228Z",
+      "productId": "containerd",
+      "productName": "containerd",
+      "category": "container",
+      "kind": "verdict-up",
+      "message": "Verdict HOLD → GO",
+      "from": "HOLD",
+      "to": "GO"
+    },
+    {
+      "at": "2027-01-01T15:40:32.228Z",
+      "productId": "tekton",
+      "productName": "Tekton Pipelines",
+      "category": "iac-cicd",
+      "kind": "verdict-up",
+      "message": "Verdict NO-GO → HOLD",
+      "from": "NO-GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2027-01-01T15:40:32.228Z",
+      "productId": "fluent-bit",
+      "productName": "Fluent Bit",
+      "category": "observability",
+      "kind": "new-version",
+      "message": "Latest 5.2.2 → 5.2.3",
+      "from": "5.2.2",
+      "to": "5.2.3"
+    },
+    {
+      "at": "2027-01-01T15:40:32.228Z",
+      "productId": "fluent-bit",
+      "productName": "Fluent Bit",
+      "category": "observability",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2027-01-01T15:40:32.228Z",
+      "productId": "mariadb",
+      "productName": "MariaDB",
+      "category": "runtime",
+      "kind": "verdict-down",
+      "message": "Verdict GO → HOLD",
+      "from": "GO",
+      "to": "HOLD"
+    },
+    {
+      "at": "2027-01-01T15:40:32.228Z",
+      "productId": "qt",
+      "productName": "Qt",
+      "category": "framework",
+      "kind": "eol-soon",
+      "message": "90 days of support left — plan the upgrade"
+    },
     {
       "at": "2026-12-31T15:09:13.234Z",
       "productId": "opentofu",
@@ -3900,66 +3958,6 @@
       "message": "Verdict HOLD → GO",
       "from": "HOLD",
       "to": "GO"
-    },
-    {
-      "at": "2026-11-29T16:06:18.326Z",
-      "productId": "ionic",
-      "productName": "Ionic Framework",
-      "category": "framework",
-      "kind": "new-version",
-      "message": "Latest 9.0.13 → 9.0.14",
-      "from": "9.0.13",
-      "to": "9.0.14"
-    },
-    {
-      "at": "2026-11-29T16:06:18.326Z",
-      "productId": "ionic",
-      "productName": "Ionic Framework",
-      "category": "framework",
-      "kind": "verdict-up",
-      "message": "Verdict HOLD → GO",
-      "from": "HOLD",
-      "to": "GO"
-    },
-    {
-      "at": "2026-11-29T16:06:18.326Z",
-      "productId": "capacitor",
-      "productName": "Capacitor",
-      "category": "framework",
-      "kind": "new-version",
-      "message": "Latest 8.6.2 → 8.6.3",
-      "from": "8.6.2",
-      "to": "8.6.3"
-    },
-    {
-      "at": "2026-11-29T16:06:18.326Z",
-      "productId": "tauri",
-      "productName": "Tauri",
-      "category": "framework",
-      "kind": "new-version",
-      "message": "Latest 2.12.7 → 2.13.0",
-      "from": "2.12.7",
-      "to": "2.13.0"
-    },
-    {
-      "at": "2026-11-29T16:06:18.326Z",
-      "productId": "tauri",
-      "productName": "Tauri",
-      "category": "framework",
-      "kind": "verdict-down",
-      "message": "Verdict GO → NO-GO",
-      "from": "GO",
-      "to": "NO-GO"
-    },
-    {
-      "at": "2026-11-29T16:06:18.326Z",
-      "productId": "qt",
-      "productName": "Qt",
-      "category": "framework",
-      "kind": "new-version",
-      "message": "Latest 6.12.0 → 6.12.1",
-      "from": "6.12.0",
-      "to": "6.12.1"
     }
   ]
 }
